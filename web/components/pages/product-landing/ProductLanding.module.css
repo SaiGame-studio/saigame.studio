@@ -405,6 +405,22 @@
   gap: clamp(24px, 3vw, 40px);
 }
 
+/* each group spans its title row plus one row per item; subgrid shares those rows
+   across the columns, so the Nth item of every group has the same height */
+.groups > li {
+  display: grid;
+  grid-row: span var(--group-rows, 5);
+  grid-template-rows: subgrid;
+  row-gap: 0;
+}
+
+.groups .featureList {
+  display: grid;
+  grid-row: span var(--group-items, 4);
+  grid-template-rows: subgrid;
+  row-gap: 0;
+}
+
 .groupTitle {
   margin: 0 0 4px;
   padding-bottom: 12px;

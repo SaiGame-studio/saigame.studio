@@ -85,7 +85,7 @@ export default async function SaiServerProduct() {
           <p className={s.sectionLead}>{rich(t(features.lead))}</p>
           <ul className={s.groups}>
             {features.groups.map((group) => (
-              <li key={group.title}>
+              <li key={group.title} style={{ "--group-items": group.items.length, "--group-rows": group.items.length + 1 } as React.CSSProperties}>
                 <h3 className={s.groupTitle}>{t(group.title)}</h3>
                 <dl className={s.featureList}>
                   {group.items.map((f) => (
