@@ -197,7 +197,7 @@ export const COPY = {
 
   close: {
     title: "Let your team get back to making games.",
-    lead: "Talk with the Sai Server team about what your game needs and ask about the 6-month sponsored infrastructure program.",
+    lead: "Talk with the Sai Server team about what your game needs.",
     start: "Create your studio on Sai Server",
     discord: "Talk to us on Discord",
   },
