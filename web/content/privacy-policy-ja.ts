@@ -59,7 +59,7 @@ export const ja: Block[] = [
   { type: "p", text: "当社は、必要な場合に限り、各当事者に必要なデータのみを共有します：" },
   { type: "ul", items: [
     "当社に代わってサーバー、ネットワーク保護、ファイルストレージを運用するホスティングおよびインフラ事業者（Cloudflare など）。",
-    "お客様が選んだ方法に応じて決済を処理する決済事業者（Tebex、Paddle、SePay、9Pay、MoMo、銀行振込など）。入力された決済情報を受け取り、決済結果を当社に送信します。",
+    "決済事業者は、取引の処理・照合に必要な情報を受け取り、取引状況を当社に通知します。現在利用している決済事業者は Tebex と SePay です。利用可能な事業者は変更される場合があります。お支払いの前に、[Sai Server の決済ページ](https://server.saigame.studio/payment)または[Sai Play の sGem 購入ページ](https://play.saigame.studio/sgem)で、取引を処理する事業者をご確認いただけます。",
     "AI 事業者（Anthropic、Google、OpenAI）。AI 機能に送信された内容に限ります。",
     "サービスメールを配信するメール事業者、および登録時に無効なアドレスや使い捨てアドレスをブロックするためのメール検証サービス。",
     "Google でのサインインや Steam アカウントの連携を選んだ場合の Google と Valve（Steam）、および第 5 項に記載の Google アナリティクス。",

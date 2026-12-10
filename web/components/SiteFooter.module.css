@@ -101,6 +101,17 @@
   padding: 20px clamp(16px, 5vw, 48px) 28px;
 }
 
+.legalLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+
+.legalLinks a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .copy {
   margin: 0;
   font-size: 0.875rem;

@@ -72,7 +72,7 @@ const en: Block[] = [
   { type: "p", text: "We share personal data only when needed, and only the data each party needs:" },
   { type: "ul", items: [
     "Hosting and infrastructure providers that run our servers, network protection and file storage (such as Cloudflare), on our behalf.",
-    "Payment providers that process your payments, depending on the method you choose (such as Tebex, Paddle, SePay, 9Pay, MoMo or bank transfer). They receive the payment details you enter and send us the result of the payment.",
+    "Payment providers receive the information needed to process and reconcile your transaction and send us its status. Our current payment providers are Tebex and SePay. Available providers may change over time. You can check the provider for your transaction on the [Sai Server payment page](https://server.saigame.studio/payment) or the [Sai Play sGem purchase page](https://play.saigame.studio/sgem) before paying.",
     "AI providers (Anthropic, Google and OpenAI), only for the content you submit to AI features.",
     "Email service providers that deliver our service emails, and an email validation service used at sign-up to block invalid and disposable addresses.",
     "Google and Valve (Steam), when you choose to sign in with Google or link your Steam account, and Google Analytics as described in section 5.",
@@ -180,7 +180,7 @@ const vi: Block[] = [
   { type: "p", text: "Chúng tôi chỉ chia sẻ dữ liệu cá nhân khi cần thiết, và chỉ phần dữ liệu mà mỗi bên cần:" },
   { type: "ul", items: [
     "Nhà cung cấp hạ tầng và lưu trữ vận hành máy chủ, bảo vệ mạng và lưu trữ tệp (như Cloudflare) thay mặt chúng tôi.",
-    "Nhà cung cấp thanh toán xử lý giao dịch của bạn, tùy phương thức bạn chọn (như Tebex, Paddle, SePay, 9Pay, MoMo hoặc chuyển khoản ngân hàng). Họ nhận thông tin thanh toán bạn nhập và gửi lại cho chúng tôi kết quả giao dịch.",
+    "Nhà cung cấp dịch vụ thanh toán nhận thông tin cần thiết để xử lý, đối soát giao dịch và thông báo trạng thái giao dịch cho chúng tôi. Hiện chúng tôi sử dụng Tebex và SePay. Nhà cung cấp có thể thay đổi theo thời gian. Bạn có thể kiểm tra đơn vị xử lý giao dịch của mình tại [trang Thanh toán của Sai Server](https://server.saigame.studio/payment) hoặc [trang Mua sGem của Sai Play](https://play.saigame.studio/sgem) trước khi thanh toán.",
     "Nhà cung cấp AI (Anthropic, Google và OpenAI), chỉ với nội dung bạn gửi tới các tính năng AI.",
     "Nhà cung cấp dịch vụ gửi email dịch vụ của chúng tôi, và dịch vụ kiểm tra email dùng khi đăng ký để chặn địa chỉ không hợp lệ hoặc dùng một lần.",
     "Google và Valve (Steam), khi bạn chọn đăng nhập bằng Google hoặc liên kết tài khoản Steam, và Google Analytics như mô tả ở mục 5.",

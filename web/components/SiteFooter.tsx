@@ -1,11 +1,12 @@
 // Site-wide footer, shared by every page (Kubio pages and the CSS-module pages alike).
 import { getI18n } from "@/lib/i18n";
+import { TRANSACTION_POLICIES_PATH } from "@/content/transaction-policies";
 import s from "./SiteFooter.module.css";
 
 const LOGO_SRC = "/wp-content/uploads/2025/12/LogoSaiGame_shadown.png";
 
 export default async function SiteFooter() {
-  const { t } = await getI18n();
+  const { t, href } = await getI18n();
   const columns = [
     {
       title: t("Products"),
@@ -66,7 +67,10 @@ export default async function SiteFooter() {
       </div>
       <div className={s.bottom}>
         <p className={s.copy}>© 2026 SaiGame. {t("All rights reserved.")}</p>
-        <a className={s.link} href="/privacy-policy/">{t("Privacy Policy")}</a>
+        <div className={s.legalLinks}>
+          <a className={s.link} href={href("/privacy-policy/")}>{t("Privacy Policy")}</a>
+          <a className={s.link} href={href(TRANSACTION_POLICIES_PATH)}>{t("Transaction Policies")}</a>
+        </div>
       </div>
     </footer>
   );
