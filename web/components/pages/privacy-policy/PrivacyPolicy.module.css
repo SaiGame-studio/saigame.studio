@@ -152,6 +152,20 @@
   color: #fff;
 }
 
+.article .serverLink,
+.article .playLink {
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.article .serverLink:not(:hover) {
+  color: var(--blue-2);
+}
+
+.article .playLink:not(:hover) {
+  color: var(--blue-3);
+}
+
 .article a:focus-visible,
 .toc a:focus-visible {
   outline: 2px solid var(--blue-3);
