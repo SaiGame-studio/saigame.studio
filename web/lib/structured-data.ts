@@ -72,8 +72,8 @@ export function videoGameJsonLd(game: Game, path: string, description: string) {
   };
 }
 
-export function blogPostingJsonLd(post: BlogPost, description: string) {
-  const url = absoluteUrl(`/blog/${post.slug}/`);
+export function blogPostingJsonLd(post: BlogPost, description: string, path: string) {
+  const url = absoluteUrl(path);
   return {
     "@context": "https://schema.org",
     "@type": "BlogPosting",

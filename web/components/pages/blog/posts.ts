@@ -6,6 +6,7 @@ export type BlogPost = {
   /** ISO date, shown in the visitor's language */
   date: string;
   image?: string;
+  imageAlt?: string;
   /** the post opens with a video embed: the list still shows the image, the post page skips it */
   video?: boolean;
   excerpt?: string;
@@ -14,6 +15,15 @@ export type BlogPost = {
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "unity-spark",
+    title: "Unity Spark made an archery game and held the bow backwards",
+    date: "2026-12-12",
+    image: "/images/blog/unity-spark-archery-prototype.jpg",
+    imageAlt: "Unity Spark’s archery prototype showing the character holding the bow in the wrong hand",
+    description: "SaiGame reviews Unity Spark beta: fast 3D prototypes, a bow held backwards, and why bringing a project into Unity Editor matters before paying.",
+    excerpt: "A playable prototype in two hours. Five or six prompts to fix the bow. SaiGame reviews where Unity Spark saves time and where it gets in the way.",
+  },
   {
     slug: "game-making-challenge",
     description: "SaiGame's Game Making Challenge: the games made month by month, from Hạnh đầu đà and Thánh Gióng to SG11 and Infinite Bookshelf.",

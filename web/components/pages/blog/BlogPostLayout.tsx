@@ -16,7 +16,7 @@ function Arrow({ back = false }: { back?: boolean }) {
 }
 
 export default async function BlogPostLayout({ slug, children }: { slug: string; children: React.ReactNode }) {
-  const { t, lang } = await getI18n();
+  const { t, lang, href } = await getI18n();
   const index = BLOG_POSTS.findIndex((post) => post.slug === slug);
   const post = BLOG_POSTS[index];
   // the list is newest first: "newer" is the previous entry, "older" the next one
@@ -25,11 +25,11 @@ export default async function BlogPostLayout({ slug, children }: { slug: string;
 
   return (
     <div className={s.page}>
-      <JsonLd data={blogPostingJsonLd(post, post.description)} />
-      <JsonLd data={breadcrumbJsonLd([["Blog", "/blog/"], [post.title, `/blog/${post.slug}/`]])} />
+      <JsonLd data={blogPostingJsonLd({ ...post, title: t(post.title) }, t(post.description), href(postHref(post)))} />
+      <JsonLd data={breadcrumbJsonLd([[t("Blog"), href("/blog/")], [t(post.title), href(postHref(post))]])} />
       <article className="h-navigation-padding" aria-labelledby="post-title">
         <header className={`${s.wrap} ${s.header}`}>
-          <a className={s.back} href="/blog/">
+          <a className={s.back} href={href("/blog/")}>
             <Arrow back /> {t("Blog")}
           </a>
           <time className={s.date} dateTime={post.date}>{formatDate(post.date, lang)}</time>
@@ -38,7 +38,7 @@ export default async function BlogPostLayout({ slug, children }: { slug: string;
 
         {post.image && !post.video && (
           <div className={`${s.wrap} ${s.cover}`}>
-            <img className={s.coverImage} src={post.image} alt="" decoding="async" />
+            <img className={s.coverImage} src={post.image} alt={post.imageAlt ? t(post.imageAlt) : ""} decoding="async" />
           </div>
         )}
 
@@ -49,13 +49,13 @@ export default async function BlogPostLayout({ slug, children }: { slug: string;
         <nav className={s.pager} aria-label={t("More posts")}>
           <div className={`${s.wrap} ${s.pagerGrid}`}>
             {older ? (
-              <a className={s.pagerLink} href={postHref(older)}>
+              <a className={s.pagerLink} href={href(postHref(older))}>
                 <span className={s.pagerLabel}><Arrow back /> {t("Older post")}</span>
                 <span className={s.pagerTitle}>{t(older.title)}</span>
               </a>
             ) : <span />}
             {newer && (
-              <a className={`${s.pagerLink} ${s.pagerNext}`} href={postHref(newer)}>
+              <a className={`${s.pagerLink} ${s.pagerNext}`} href={href(postHref(newer))}>
                 <span className={s.pagerLabel}>{t("Newer post")} <Arrow /></span>
                 <span className={s.pagerTitle}>{t(newer.title)}</span>
               </a>
