@@ -1,4 +1,10 @@
 {
+ "Text size": "文字サイズ",
+ "Smaller text": "文字を小さくする",
+ "Larger text": "文字を大きくする",
+ "Is every game made with AI “AI Slop”? Steam made me declare it next to drugs and nudity": "AIを使えば「AI Slop」なのか？SteamでAIを薬物や性的表現と並べて申告した",
+ "Publishing Infinite Bookshelf on Steam: declaring generative AI in the same content survey as violence, drugs and nudity casts every AI-assisted game as “AI Slop”.": "Infinite BookshelfをSteamで公開して感じたこと。生成AIの申告が暴力、薬物、性的表現と同じコンテンツ調査に並ぶと、AIを使ったゲームはすべて「AI Slop」と見なされかねません。",
+ "Steam asks about generative AI in the same survey as violence, drugs and nudity. Is a game polished for five years with AI more “AI Slop” than one rushed out in a month without it?": "Steamは生成AIの使用を、暴力、薬物、性的表現と同じアンケートで尋ねます。AIを使って5年磨いたゲームは、AIなしで1か月で急造したゲームより「AI Slop」なのでしょうか？",
  "Unity Spark made an archery game and held the bow backwards": "Unity Sparkで弓ゲームができた。弓を持つ手が逆だった",
  "Unity Spark’s archery prototype showing the character holding the bow in the wrong hand": "Unity Sparkの試作品で、キャラクターが弓を反対の手に持っている様子",
  "SaiGame reviews Unity Spark beta: fast 3D prototypes, a bow held backwards, and why bringing a project into Unity Editor matters before paying.": "SaiGameによるUnity Sparkベータ版レビュー。3Dゲーム試作の速さ、弓を逆の手に持つ問題、Unity Editorへの引き継ぎを評価します。",
