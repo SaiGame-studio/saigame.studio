@@ -17,7 +17,7 @@ export type BlogPost = {
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "steam-ai-slop",
-    title: "Is every game made with AI “AI Slop”? Steam made me declare it next to drugs and nudity",
+    title: "Does using AI make it “AI Slop”? Steam made my game declare AI next to 18+ content",
     date: "2026-12-12",
     image: "/images/blog/steam-ai-content-survey.jpg",
     skipCover: true,
