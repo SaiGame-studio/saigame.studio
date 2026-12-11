@@ -30,6 +30,13 @@ const nextConfig: NextConfig = {
       { source: "/category/tutorial", destination: "/blog/", permanent: true },
       { source: "/category/podcasts", destination: "/blog/", permanent: true },
       { source: "/recruitment", destination: "/careers/", permanent: true },
+      // Legacy author, date and comment archives have current pages for the same posts.
+      { source: "/author/simonsai", destination: "/blog/", permanent: true },
+      { source: "/2025/06/01", destination: "/blog/", permanent: true },
+      { source: "/2025/11/25", destination: "/blog/how-to-configure-google-cloud-enable-youtube-data-api-v3-for-desktop-applications/", permanent: true },
+      { source: "/2025/12/02", destination: "/blog/ss05-backend-tutorial/", permanent: true },
+      { source: "/2026/02/01", destination: "/blog/game-making-challenge/", permanent: true },
+      { source: "/nguon-goc-sai-game/comment-page-:page(\\d+)", destination: "/blog/nguon-goc-sai-game/", permanent: true },
       // the Unity Dev Basic course moved to /game-courses/ (old WordPress URLs included)
       { source: "/unity-dev-basic", destination: "/game-courses/", permanent: true },
       { source: "/courses/unity-dev-basic", destination: "/game-courses/", permanent: true },
