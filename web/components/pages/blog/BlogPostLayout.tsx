@@ -5,6 +5,7 @@ import { getI18n } from "@/lib/i18n";
 import { blogPostingJsonLd, breadcrumbJsonLd } from "@/lib/structured-data";
 import { BLOG_POSTS } from "./posts";
 import { formatDate, postHref } from "./format";
+import { TextSizeBody, TextSizeControl } from "./TextSize";
 import s from "./BlogPost.module.css";
 
 function Arrow({ back = false }: { back?: boolean }) {
@@ -29,20 +30,23 @@ export default async function BlogPostLayout({ slug, children }: { slug: string;
       <JsonLd data={breadcrumbJsonLd([[t("Blog"), href("/blog/")], [t(post.title), href(postHref(post))]])} />
       <article className="h-navigation-padding" aria-labelledby="post-title">
         <header className={`${s.wrap} ${s.header}`}>
-          <a className={s.back} href={href("/blog/")}>
-            <Arrow back /> {t("Blog")}
-          </a>
+          <div className={s.topRow}>
+            <a className={s.back} href={href("/blog/")}>
+              <Arrow back /> {t("Blog")}
+            </a>
+            <TextSizeControl labels={{ group: t("Text size"), smaller: t("Smaller text"), larger: t("Larger text") }} />
+          </div>
           <time className={s.date} dateTime={post.date}>{formatDate(post.date, lang)}</time>
           <h1 id="post-title" className={s.title}>{t(post.title)}</h1>
         </header>
 
-        {post.image && !post.video && (
+        {post.image && !post.skipCover && (
           <div className={`${s.wrap} ${s.cover}`}>
             <img className={s.coverImage} src={post.image} alt={post.imageAlt ? t(post.imageAlt) : ""} decoding="async" />
           </div>
         )}
 
-        <div className={`${s.wrap} ${s.body}`}>{children}</div>
+        <TextSizeBody className={`${s.wrap} ${s.body}`}>{children}</TextSizeBody>
       </article>
 
       {(newer || older) && (

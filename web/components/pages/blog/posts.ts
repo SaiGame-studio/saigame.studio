@@ -7,14 +7,23 @@ export type BlogPost = {
   date: string;
   image?: string;
   imageAlt?: string;
-  /** the post opens with a video embed: the list still shows the image, the post page skips it */
-  video?: boolean;
+  /** the post page shows no cover because the body opens with a video embed or places the image itself; the list still shows the image */
+  skipCover?: boolean;
   excerpt?: string;
   /** meta description and structured-data summary (English key for t(); Vietnamese posts keep Vietnamese) */
   description: string;
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "steam-ai-slop",
+    title: "Is every game made with AI “AI Slop”? Steam made me declare it next to drugs and nudity",
+    date: "2026-12-12",
+    image: "/images/blog/steam-ai-content-survey.jpg",
+    skipCover: true,
+    description: "Publishing Infinite Bookshelf on Steam: declaring generative AI in the same content survey as violence, drugs and nudity casts every AI-assisted game as “AI Slop”.",
+    excerpt: "Steam asks about generative AI in the same survey as violence, drugs and nudity. Is a game polished for five years with AI more “AI Slop” than one rushed out in a month without it?",
+  },
   {
     slug: "unity-spark",
     title: "Unity Spark made an archery game and held the bow backwards",
@@ -66,7 +75,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "sai-rewind-2024-nhat-ky-e3",
     description: "Nhật ký Sai Game tập 3 (video): nhìn lại năm 2024 của Sai Game.",
-    video: true,
+    skipCover: true,
     title: "Sai Rewind 2024 – Nhật ký E3",
     date: "2025-06-01",
     image: "/wp-content/uploads/2025/06/maxresdefault.webp",
@@ -74,7 +83,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "cu-phot-unity-2023-nhat-ky-e2",
     description: "Nhật ký Sai Game tập 2 (video): nhìn lại cú phốt Unity năm 2023.",
-    video: true,
+    skipCover: true,
     title: "Cú phốt Unity 2023 – Nhật Ký – E2",
     date: "2025-06-01",
     image: "/wp-content/uploads/2025/06/maxresdefault.jpg",
@@ -82,7 +91,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "nguon-goc-sai-game",
     description: "Nhật ký Sai Game tập 1 (video): câu chuyện Sai Game bắt đầu như thế nào.",
-    video: true,
+    skipCover: true,
     title: "Nguồn gốc Sai Game – Nhật Ký – E1",
     date: "2025-02-25",
     image: "/wp-content/uploads/2025/02/maxresdefault.jpg",
